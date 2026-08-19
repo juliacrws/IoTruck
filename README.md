@@ -29,4 +29,6 @@ A arquitetura proposta cria uma esteira contínua, resiliente e escalável para 
 * `arquitetura-iotruck.archimate`: Arquivo editável do projeto (pode ser aberto no software Archi).
 
 ---
-*Projeto desenvolvido para fins acadêmicos.*
+*Projeto desenvolvido para fins acadêmicos na discpilina de Data Ethics, Governance & Security In The AI Age.*
+
+BY Julia de Moraes Barbosa, Mariana Ishikawa Mota e Mariana Ayumi Dantas Kuramitsu.
